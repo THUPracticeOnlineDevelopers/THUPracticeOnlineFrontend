@@ -1,4 +1,8 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# THUPracticeOnlineFrontend
+This is the offical repo for the frontend of THUPracticeOnline.
+
+## What is THUPracticeOnline?
+**THUPracticeOnline**, also **酒井实践在线** in Chinese, is an open-source project completed in **Software Engineering 2025 Spring**. It is aimed at providing all the essential service used in the workflow of THU's practice. In our team, [misharo9](https://github.com/misharo9) and [zzzzuzzzz](https://github.com/zzzzuzzzz)  are responsible for the backend. And [InitiatorAtao](https://github.com/InitiatorAtao) and [zou-git](https://github.com/zou-git) are responsible for the frontend.
 
 ## Getting Started
 
